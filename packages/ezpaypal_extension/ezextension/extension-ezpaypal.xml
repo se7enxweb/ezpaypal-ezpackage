@@ -5,22 +5,22 @@
   <file name="LICENSE" md5sum="0636e73ff0215e8d672dc4c32c317bb3"/>
   <file name="README" md5sum="d839d22cb2b90434b9b4718902b01bbf"/>
   <file name="classes" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="ezpaypalchecker.php" path="/classes" md5sum="a4814eb6117d1b3fee664a676a9f808d"/>
-  <file name="ezpaypalgateway.php" path="/classes" md5sum="81a5a1afb68e74777a6c4f9b2d16bf8f"/>
+  <file name="ezpaypalchecker.php" path="/classes" md5sum="df703184dbf2bd2cd7b7e05e946ab72e"/>
+  <file name="ezpaypalgateway.php" path="/classes" md5sum="a5e18dec34dcaa586c6a2d66190ad8e6"/>
   <file name="runnable" path="/classes" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="views" path="/classes/runnable" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="paypal" path="/classes/runnable/views" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="notify_url.php" path="/classes/runnable/views/paypal" md5sum="4eeccddb7983940ed91dcec4010aacae"/>
-  <file name="composer.json" md5sum="754962c0cd884e54ddd52b118779fcfb"/>
+  <file name="notify_url.php" path="/classes/runnable/views/paypal" md5sum="4b09893806847a47f596451c3ce86a76"/>
+  <file name="composer.json" md5sum="b40ff77012e87e74ef719e122acd44fa"/>
   <file name="doc" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="changelogs" path="/doc" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="CHANGELOG-1.0" path="/doc/changelogs" md5sum="7b904e4e4d48fe44718ed713f6fc590a"/>
-  <file name="extension.xml" md5sum="f0f3ef1209aa178ba61d7777e72b3684"/>
-  <file name="ezinfo.php" md5sum="9e863fe90d2cda3c2f5e89f46fb920d3"/>
+  <file name="extension.xml" md5sum="72294cd71150544fe4d5e30eb2862bec"/>
+  <file name="ezinfo.php" md5sum="4eefdc8964b3d2f1ca1a4e853abbfe3b"/>
   <file name="modules" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="paypal" path="/modules" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
-  <file name="module.php" path="/modules/paypal" md5sum="75e7d8679fc6fe5c55c6012049746a2b"/>
-  <file name="notify_url.php" path="/modules/paypal" md5sum="91d4a75a3000828f192245c04f1f4187"/>
+  <file name="module.php" path="/modules/paypal" md5sum="ccc2d54eb7fbaa80946a88f262e42a25"/>
+  <file name="notify_url.php" path="/modules/paypal" md5sum="0784cd5790eef117face6a38c39f216f"/>
   <file name="settings" md5sum="d41d8cd98f00b204e9800998ecf8427e" type="dir"/>
   <file name="module.ini.append" path="/settings" md5sum="bf20e6b73e717f910d55cede2d9171dd"/>
   <file name="paypal.ini" path="/settings" md5sum="ad2919364dd6bcabccf4c9b17c538062"/>
